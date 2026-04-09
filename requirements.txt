@@ -1,0 +1,118 @@
+# chest-xray-classifier requirements.txt
+# Python 3.9+ on Google Colab & Windows 11
+# Pinned versions for reproducibility; update as needed
+
+# ============================================================================
+# CORE DEEP LEARNING & ML FRAMEWORKS
+# ============================================================================
+# PyTorch — Main framework for model training
+# Install: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118 (Colab CUDA 11.8)
+torch
+torchvision
+torchaudio
+
+# TensorFlow (optional, for reference)
+# tensorflow==2.13.0
+
+# ============================================================================
+# COMPUTER VISION & MODEL UTILITIES
+# ============================================================================
+# timm — Pretrained model zoo (includes DenseNet-121 variants)
+timm
+
+# opencv-python — Image processing
+opencv-python
+
+# scikit-image — Image utilities
+scikit-image
+
+# Pillow — Image I/O
+Pillow
+
+# pytorch-grad-cam — Grad-CAM heatmap generation
+grad-cam
+
+# ============================================================================
+# DATA PROCESSING & ANALYSIS
+# ============================================================================
+# pandas — Data manipulation
+pandas
+
+# numpy — Numerical arrays
+numpy
+
+# scipy — Scientific computing
+scipy
+
+# scikit-learn — Metrics, preprocessing, sampling
+scikit-learn
+
+# ============================================================================
+# VISUALIZATION & PLOTTING
+# ============================================================================
+# matplotlib — Base plotting library
+matplotlib
+
+# seaborn — Statistical visualizations
+seaborn
+
+# plotly — Interactive plots (for ROC curves, etc.)
+plotly
+
+# kaleido — Static image export for plotly
+kaleido
+
+# ============================================================================
+# DEPLOYMENT & WEB APP
+# ============================================================================
+# Streamlit — Web framework for deployment
+streamlit
+
+# streamlit-option-menu — Sidebar navigation component
+streamlit-option-menu
+
+# ============================================================================
+# CONFIGURATION & UTILITIES
+# ============================================================================
+# PyYAML — YAML config file parsing
+PyYAML
+
+# tqdm — Progress bars
+tqdm
+
+# python-dotenv — Environment variable management
+python-dotenv
+
+# ============================================================================
+# DEVELOPMENT & TESTING (OPTIONAL)
+# ============================================================================
+# black — Code formatting
+black
+
+# flake8 — Linting
+flake8
+
+# pytest — Unit testing
+pytest
+
+# ============================================================================
+# GOOGLE COLAB UTILITIES (OPTIONAL)
+# ============================================================================
+# google-colab is pre-installed on Colab; no need to include
+# google-colab==1.0.0
+
+# ============================================================================
+# NOTES FOR COLAB SETUP
+# ============================================================================
+# 1. GPU Support:
+#    - Colab comes with CUDA 11.8 pre-installed
+#    - pip auto-detects GPU and installs matching PyTorch binaries
+#    - No need to explicitly install CUDA or cuDNN
+#
+# 2. Installation Command for Colab:
+#    !pip install -q -r /content/drive/MyDrive/chest-xray-classifier/requirements.txt
+#
+# 3. Kaggle API (for dataset download):
+#    - Install: pip install kaggle
+#    - Set up credentials: https://www.kaggle.com/settings/account
+#    - Place ~/.kaggle/kaggle.json before running dataset download

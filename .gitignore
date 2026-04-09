@@ -1,0 +1,104 @@
+# Chest X-Ray Classifier .gitignore
+# Prevent large/sensitive files from being committed to GitHub
+
+# ============================================================================
+# DATA FILES (Large, not git-friendly)
+# ============================================================================
+# Raw X-ray images (~112GB for full dataset)
+data/raw/
+data/sample/
+
+# Processed data files (CSVs, etc.)
+data/processed/
+
+# ============================================================================
+# MODEL CHECKPOINTS & WEIGHTS
+# ============================================================================
+# Trained model weights (~150-200MB each)
+outputs/checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.pkl
+
+# ============================================================================
+# PYTHON & VIRTUAL ENVIRONMENTS
+# ============================================================================
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ============================================================================
+# IDE & EDITOR
+# ============================================================================
+# Visual Studio Code
+.vscode/
+.vscode/settings.json
+
+# PyCharm
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# ============================================================================
+# OUTPUT FILES (User should generate on their own machine)
+# ============================================================================
+# Large output files
+outputs/figures/
+outputs/results/
+outputs/*.log
+
+# TensorBoard logs (if used)
+runs/
+logs/
+
+# ============================================================================
+# OS-SPECIFIC
+# ============================================================================
+# Windows
+Thumbs.db
+*.lnk
+
+# Linux
+.cache/
+
+# ============================================================================
+# MISCELLANEOUS
+# ============================================================================
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+
+# Documentation builds (if applicable)
+docs/_build/
+
+# Google Colab notebooks (optional)
+# .ipynb files can be large; consider using nbstripout or Jupyter clear output
+*.md
+/.claude
+/app
+/notebooks/01_EDA.ipynb
+/notebooks/03_training.ipynb
+/notebooks/04_evaluation.ipynb
+/notebooks/05_gradcam.ipynb
+CheXNet_Training_Colab.ipynb
